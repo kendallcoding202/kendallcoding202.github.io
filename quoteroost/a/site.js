@@ -1,0 +1,1 @@
+for(let e of document.querySelectorAll(`button[data-copy]`))e.hidden=!1,e.addEventListener(`click`,()=>{let t=e.closest(`.copy`).querySelector(`pre`).textContent,n=e.textContent;navigator.clipboard.writeText(t).then(()=>{e.textContent=`Copied`},()=>{e.textContent=`Press and hold the text to copy`}).then(()=>setTimeout(()=>e.textContent=n,1800))});
